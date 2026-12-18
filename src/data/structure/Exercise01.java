@@ -8,7 +8,7 @@ package data.structure;
  *
  * @author HP
  */
-public class Exercise1.0 {
+public class Exercise01 {
     public static void main(String[] args) {
         // Declare and initialize the integer array
         int[] numbers = {25, 4, 16, 9, 10};
