@@ -10,7 +10,7 @@ package data.structure;
  */
 import java.util.Scanner;
 
-public class Exercise3 {
+public class Exercise1.3 {
     public static void main(String[] args) {
         // Declare an integer array that can hold 5 elements
         int[] numbers = new int[5];
